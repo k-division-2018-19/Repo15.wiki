@@ -76,8 +76,8 @@ https://www.youtube.com/watch?v=8hlQ0MiowN8&t=7s
 ##   List out each components with details you have found out ?
 ans:  SI NO| ITEMS 
 -|-
-1.|Aurdino   
-2.|Ir sensor
+1.|Arduino   
+2.|IR sensor
  3.|Stepper motor
  4.|Relay
  5.|adapter
