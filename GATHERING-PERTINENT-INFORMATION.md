@@ -83,6 +83,67 @@ ans:  SI NO| ITEMS
  8.|DC motor
  9.|Battery
  10.|Drivers 
+## Components needed for the design:
+
+1)	Connecting wires=>Depending upon the demands of the operations to be handled by the robot ,different types of 
+        connecting wires may be used.They are used to connect the different sections of the system.
+
+       ![](http://www.robotictutorials.com/assets/wired%20robot/Rainbow.jpg)
+                        
+                        Figure(5)-Connecting wires
+        
+
+2)	Microcontroller => A microcontroller has a dedicated input device and often (but not always) has a small LED or LCD display for output. A microcontroller also takes input from the device it is controlling and controls the device by sending signals to different components in the device.
+
+  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdVWK72fOMqkKP3sKLxcLsTu-hdUfx8CBMZHkeEzJMv80Q_xp)
+   Figure(6)-Microcontroller
+
+3)	Screws and Hinges=> They are used to assemble and integrate  all the components in a complete device.
+
+  ![](http://web.mit.edu/johnrom/www/design/boeing/images/image8.png)
+
+       Figure(7)-Screws and hinges
+
+4)	IR sensor=> IR sensors are widely used for measuring distances, so they can be used in robotics for obstacles avoidance. Active Infrared (IR) sensors can be an emitter and detector, which operate at the same wavelength. It is also known as photoelectric sensor working with reflective surfaces.
+
+![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg)
+
+    Figure(8)-IR sensors
+
+5)	DC motors=>At an electromechanical level, the DC motor is designed to convert the electrical current into energy that will drive the mechanics to a robot by applying a certain degree of torque to the motor shaft. Typically, a permanent magnet DC motor is used in the design and construction of robots.
+
+![](https://hackster.imgix.net/uploads/image/file/104920/F9OA96OII3H9252.LARGE.gif?auto=compress&gifq=35&w=740&h=555&fit=max)
+
+Figure(9)-DC motors
+
+6)	Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
+
+![](https://ae01.alicdn.com/kf/HTB19x0LX6vuK1Rjy0Faq6x2aVXaT/L298N-L298P-4A-Dual-Channel-DC-Motor-Driver-Module-Stepper-Motor-Driver-Shield-for-Arduino-5.jpg_640x640.jpg)
+
+Figure(10)-Motor Drivers
+
+7)	Power supply=> The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
+
+![](https://www.petervis.com/Raspberry_PI/Breadboard_Power_Supply/YwRobot_Breadboard_Power_Supply/Breadboard_Power_Supply_YwRobot_Headers.gif)
+
+Figure(11)-Breadboard power supply
+
+8)	Acrylic sheet=> Most people like to use acrylic Plexiglas sheets in place of glass for transparent applications.
+
+![](https://sc01.alicdn.com/kf/HTB1QjpedDnI8KJjSszbq6z4KFXaP/0-15mm-Transparent-Clear-PET-Plastic-Sheet.jpg_350x350.jpg)
+
+Figure(12)-Acrylic sheets
+
+9)	Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
+
+![](https://www.arduino.cc/en/uploads/Guide/MotorBoardLabeled.png)
+
+Figure(13)-Arduino
+
+10)     Decoder=>A decoder is a circuit that changes a code into a set of signals and does the reverse of encoding.
+
+![](https://www.elprocus.com/wp-content/uploads/2013/08/MT8870C-MT8870C-Circuit.png)
+
      
 ## 5Q)  Make sure the information you collect are recent enough
 
