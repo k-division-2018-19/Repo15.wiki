@@ -1,4 +1,7 @@
 # Gathering pertinent information     -'K' division ; Team-15
+### History
+
+In 1966 Sega introduced an electro-mechanical game called Periscope - an early submarine simulator and light gun shooter which used lights and plastic waves to simulate sinking ships from a submarine. It became an instant success in Japan, Europe, and North America, where it was the first arcade game to cost a quarter per play, which would remain the standard price for arcade games for many years to come. In 1967 Taito released an electro-mechanical arcade game of their own, Crown Soccer Special, a two-player sports game that simulated association football, using various electronic components, including electronic versions of pinball flippers.
 ## 1Q.What kind of information sources are to be searched?
 
  The sources used in the course project are very realiable and verified. Many youtube channels and Wikipedia have 
