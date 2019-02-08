@@ -12,7 +12,6 @@ Question such as | Answer | This Question helps Designer in
 2.What audience does it target?|all age groups|Objective
 3.What should be the dimensions of the game machine?|30x30x30|Constraint
 4.How much distance it catches sensor of the game machine?|1m|Constraint
-
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000|Constraint
 8.How should the game machine interact with the user?|Through sensor|Function
