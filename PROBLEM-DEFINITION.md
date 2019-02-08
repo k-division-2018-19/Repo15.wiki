@@ -1,16 +1,16 @@
 
 ### Phase 1:Problem Definition
 ### Case study
-1. Need Statement:"game machine"
-2. Designers: prashant kumar,nishant ab,prajwal patang,pirthwi chalse
-3. Clients: Doddesh marabel
-4. Users: youth 
+1. Need Statement:"Game Machine"
+2. Designers: Prashant Kumar, Nishant A Bhoomaraddi, Prajwal Patang ,Pruthvi Chalase
+3. Clients: Doddesh Marebal
+4. Users: Youth and children
 
 Question such as | Answer | This Question helps Designer in
 -|-|-
 1.What are your primary requirements?|The game machine sensor should be strong enough|Objective
 2.How should be the power backup of the game machine?|3 hours|Objective
-3.What should be the dimensions of the game machinr?|20x20x20|Objective
+3.What should be the dimensions of the game machine?|20x20x20|Objective
 4.How much distance it catches sensor of the game machine?|1m|Constraint
 5.What is the time duration to complete the project?|3 months|Constraint
 6.What should be the maximum weight of the prototype?|700g|Constraint
