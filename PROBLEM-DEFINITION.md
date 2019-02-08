@@ -9,23 +9,23 @@
 Question such as | Answer | This Question helps Designer in
 -|-|-
 1.What are your primary requirements?|The game machine sensor should be strong enough|Objective
-2.How should be the power backup of the game machine?|3 hours|Objective
-3.What should be the dimensions of the game machine?|20x20x20|Objective
+2.What audience does it target?|Youth and children over 8 years|Objective
+3.What should be the dimensions of the game machine?|20x20x20|Constraint
 4.How much distance it catches sensor of the game machine?|1m|Constraint
 5.What is the time duration to complete the project?|3 months|Constraint
 6.What should be the maximum weight of the prototype?|700g|Constraint
 7.What is the budget of the project?|Rs. 3000|Constraint
 8.How should the game machine interact with the user?|Through sensor(continuous programming)|Function
 9.What all functions can it perform?|It can control the game through sensor .|Function
-10.What all extra functions can it perform ?|It can controlled game using hand.|function
+10.What all extra functions can it perform ?|It can controlled game using hand.|Function
 
 ### Following was the information obtained through basic research and customer interaction.
 
 Observation from Little survey|Requirements
 -|-
-The user should be able to use the game machine easily.|The total weight of the game machine should not exceed 700g.
+The user must be able to maneuver the controls easily .|The total weight of the game machine should not exceed 700g.
 User requires a strong sensor .|The game machine should be able to play game easily using sensor .
-game should be able to use by anyone.|The game machine should be able to controlled easily using sensor .
+It must have a simple user interface.|Children around the age of 8 years must also be able to understand the controls.
 Users require a good battery backup of the game machine.|The game machine should be able to work continuously and efficiently for user.
 Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3000-3500.
 
