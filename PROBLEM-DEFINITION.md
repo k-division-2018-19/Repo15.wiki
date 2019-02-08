@@ -62,7 +62,7 @@ proper sensor
 
 "Design a game machine  which ensures safe operations with user interaction , should be affordable and have proper sensor."
 
-### 1.2 Identify Constraints
+### Problem Definition version 1.2
 
 Weight of the game machine should not exceed 700g.
 Dimensions of the game machine should be nearly 20X20X20 cm.
