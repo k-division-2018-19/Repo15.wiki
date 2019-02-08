@@ -2,7 +2,7 @@
 ### Phase 1:Problem Definition
 ### Case study
 1. Need Statement:"Game Machine"
-2. Designers: Prashant Kumar, Nishant A Bhoomaraddi, Prajwal Patang ,Pruthvi Chalase
+2. Designers: Prashant Kumar, Nishant A Bhoomaraddi, Prajwal M Patang ,Pruthvi Chalase
 3. Clients: Doddesh Marebal
 4. Users: Youth and children
 
