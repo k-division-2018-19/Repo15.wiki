@@ -4,18 +4,18 @@
 1. Need Statement:"Game Machine"
 2. Designers: Prashant Kumar, Nishant A Bhoomraddi, Prajwal M Patang ,Pruthvi Chalase
 3. Clients: Doddesh Marebal
-4. Users: Youth and children
+4. Users: All age groups above 8 years
 
 Question such as | Answer | This Question helps Designer in
 -|-|-
-1.What are your primary requirements?|The game machine sensor should be strong enough|Objective
-2.What audience does it target?|Youth and children over 8 years|Objective
-3.What should be the dimensions of the game machine?|20x20x20|Constraint
+1.What are your primary requirements?||Objective
+2.What audience does it target?|all age groups|Objective
+3.What should be the dimensions of the game machine?|30x30x30|Constraint
 4.How much distance it catches sensor of the game machine?|1m|Constraint
-5.What is the time duration to complete the project?|3 months|Constraint
-6.What should be the maximum weight of the prototype?|700g|Constraint
+
+6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000|Constraint
-8.How should the game machine interact with the user?|Through sensor(continuous programming)|Function
+8.How should the game machine interact with the user?|Through sensor|Function
 9.What all functions can it perform?|It can control the game through sensor .|Function
 10.What all extra functions can it perform ?|It can controlled game using hand.|Function
 
@@ -23,15 +23,15 @@ Question such as | Answer | This Question helps Designer in
 
 Observation from Little survey|Requirements
 -|-
-The user must be able to maneuver the controls easily .|The total weight of the game machine should not exceed 700g.
-User requires a strong sensor .|The game machine should be able to play game easily using sensor .
+The user must be able to maneuver the controls easily .|The total weight of the game machine should not exceed 4kg(approx)
+User requires a strong sensor.|The game machine should be able to play game easily using sensor .
 It must have a simple user interface.|Children around the age of 8 years must also be able to understand the controls.
 Users require a good battery backup of the game machine.|The game machine should be able to work continuously and efficiently for user.
 Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3000-3500.
 
 ### 1.1 Prepare a list of design objectives
 
-The game machine should have a good battery backup .
+The game machine should have a good battery backup.
 
 The game machine should have strong sensor.
 
