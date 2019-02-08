@@ -44,7 +44,7 @@ The game machine sensor should be strong enough to play game easily.
 ### 1.2 Prioritize the identified design objectives
 Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
-Goals|Safety|User-Interactive|Affordable|Rugged|Score
+Goals|Safety|User-Interactive|Affordable|Sensor|Score
 -|-|-|-|-|-
 Safety|***|1|1|1|3
 User-interactive|0|***|1|1|2
