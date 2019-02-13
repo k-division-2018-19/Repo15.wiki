@@ -2,30 +2,34 @@
 ### Phase 1:Problem Definition
 ### Case study
 1. Need Statement:"Game Machine"
-2. Designers: Prashant Kumar, Nishant A Bhoomraddi, Prajwal M Patang ,Pruthvi Chalase
+2. Designers: Prashant Kumar
+              Nishant A Bhoomraddi
+              Prajwal M Patang 
+              Pruthvi Chalase
 3. Clients: Doddesh Marebal
 4. Users: All age groups above 8 years
 
 Question such as | Answer | This Question helps Designer in
 -|-|-
-1.What are your primary requirements?||Objective
-2.What audience does it target?|all age groups|Objective
-3.What should be the dimensions of the game machine?|30x30x30|Constraint
-4.How much distance it catches sensor of the game machine?|1m|Constraint
+1.What must the machine be able to do?|Entertain the user|Objective
+2.How must it interact with the user?|Screen|Objective
+3.What audience does it target?|all age groups above 8 years|Objective
+4.What should be the dimensions of the game machine?|30cm x 30 cm x 30cm|Constraint
+5.How can it be powered?|AC voltage or rechargeable battery|Constraint
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
-7.What is the budget of the project?|Rs. 3000|Constraint
-8.How should the game machine interact with the user?|Through sensor|Function
-9.What all functions can it perform?|It can control the game through sensor .|Function
-10.What all extra functions can it perform ?|It can controlled game using hand.|Function
+7.What is the budget of the project?|Rs. 3000 to rs.3500|Constraint
+8.How many chances or lives must it provide to the user|3 lives|Constraint
+9.How much time must one game-play be?|1 to 5 minutes|Constraint
+10.Should it accept inputs from the user?|Yes|Function
+11.What all functions can it perform?|It can control the game through sensor .|Function
+12.What all extra functions can it perform ?|It can controlled game using hand.|Function
 
 ### Following was the information obtained through basic research and customer interaction.
 
 Observation from Little survey|Requirements
 -|-
 The user must be able to maneuver the controls easily .|The total weight of the game machine should not exceed 4kg(approx)
-User requires a strong sensor.|The game machine should be able to play game easily using sensor .
-It must have a simple user interface.|Children around the age of 8 years must also be able to understand the controls.
-Users require a good battery backup of the game machine.|The game machine should be able to work continuously and efficiently for user.
+It must have a simple user interface.|Children around the age of 8 years must also be able to understand the controls and the game.
 Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3000-3500.
 
 ### 1.1 Prepare a list of design objectives
