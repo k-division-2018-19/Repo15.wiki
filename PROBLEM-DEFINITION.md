@@ -21,8 +21,9 @@ Question such as | Answer | This Question helps Designer in
 8.How many chances or lives must it provide to the user|3 lives|Constraint
 9.How much time must one game-play be?|1 to 5 minutes|Constraint
 10.Should it accept inputs from the user?|Yes|Function
-11.What all functions can it perform?|It can control the game through sensor .|Function
-12.What all extra functions can it perform ?|It can controlled game using hand.|Function
+11.What all functions can it perform?|It can control the game through sensor.|Function
+12.Must it record High-score?|Yes|Function
+13.Should it accept tokens from the user to activate the machine?|Yes|Function
 
 ### Following was the information obtained through basic research and customer interaction.
 
@@ -36,50 +37,68 @@ Considering the cost of all the components that are used in product, this was th
 
 The game machine should have a good battery backup.
 
-The game machine should have strong sensor.
+The game machine should be interactive with the user.
 
 The game machine should be affordable.
 
 The game machine should be safe to perform all the operations.
 
-The game machine sensor should be strong enough to play game easily.
-
 ### 1.2 Prioritize the identified design objectives
 Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
-Goals|Safety|User-Interactive|Affordable|Sensor|Score
--|-|-|-|-|-
-Safety|***|1|1|1|3
-User-interactive|0|***|1|1|2
-Affordable|0|0|***|1|1
-sensor|0|0|0|***|0
+Goals|Safety|User-Interactive|Affordable|Score
+-|-|-|-|-
+Safety|***|1|1|2
+User-interactive|0|***|1|1
+Affordable|0|0|***|0
 
 ### Rank the objectives in order decreasing value of importance
 
 Safety
+
 User-interaction
+
 Affordable
-proper sensor
 
 ### Problem Definition version 1.1
 
-"Design a game machine  which ensures safe operations with user interaction , should be affordable and have proper sensor."
+Objectives
+
+1.Safety
+
+2.User-interaction
+
+3.Affordable
+
+
+"Design a game machine  which ensures safe operations, with user interaction and should be affordable."
 
 ### Problem Definition version 1.2
 Identify constraints
 
-Weight of the game machine should not exceed 700g.
-Dimensions of the game machine should be nearly 20X20X20 cm.
-The cost of the game machine should not exceed Rs 3500.
-The project should be completed within 3 months .
+1dimensions of the game machine must not exceed 30 cm x 30 cm x 30 cm
+
+1.AC voltage or rechargeable battery
+
+2.1 to 5 minutes of game-play
+
+3.Must provide 3 chances/lives for the user
+
+4.Weight of the machine must not exceed 4 kg
+
+"Design a AC or DC powered compact game machine roughly of size 30 cm X 30 cm X 30 cm which ensures safe operations. It must have a good user Interaction and provide 3 lives in a game-play lasting from 1 to 5 minutes. The machine must not weigh more than 4 kg.
+
+
 
 ### Problem Definition version 1.3
 
-"Design a game machine which ensures safe operations with user interaction,should be affordable and proper sensor. The dimensions of the game machine should be nearly 20x20x20cm and its weight should not exceed 700g. The cost of the game machine should not exceed INR 3500 and it should be completed within 3 months."
-
 ### 1.4 Establish functions
+1.Accept inputs from the User
 
-game machine should be able to used to paly game.
-game machine should interact with the users and work as directed by the command.
-It should be able to coordinate with the continuous programming of the user.
+2.Control the game through sensors
 
+3.Keep a track of the High-score scored in the machine
+
+4.Activate upon accepting tokens from the user to activate the game
+
+"Design an affordable AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 30 cm X 30 cm X 30 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction and provide 3 lives in a game-play lasting from 1 to 5 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine.
