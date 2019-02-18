@@ -12,3 +12,15 @@ Data|Information from sensor|Display of the game
 
 ###  Black Box Representation
 
+### list of main functions
+
+### User Interaction-System Behviour table
+
+### Functional tree
+
+### Glass box representation
+
+### Morphological chart
+
+### Concepts
+
