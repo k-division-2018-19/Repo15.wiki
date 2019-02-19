@@ -12,13 +12,30 @@ Data|Information from sensor|Display of the game
 
 ###  Black Box Representation
 
+![blackbox 2](https://user-images.githubusercontent.com/47136483/53002446-b7f8a880-3452-11e9-9746-3d04e08748a6.png)
+
+
 ### list of main functions
 
-### User Interaction-System Behviour table
+1.Accept tokens
+
+2.Start the game
+
+3.Run the game and timer.
+
+4.Notify the end of time.
+
+5.Display result and reward the player.
+
+### User Interaction-System Behavior table
 
 ### Functional tree
 
+![function chart](https://user-images.githubusercontent.com/47136483/53002668-3bb29500-3453-11e9-95ee-e3b3a3a58b9d.png)
+
 ### Glass box representation
+
+![glass box](https://user-images.githubusercontent.com/47136483/53002509-d78fd100-3452-11e9-8da8-b365e1fc39ac.png)
 
 ### Morphological chart
 
