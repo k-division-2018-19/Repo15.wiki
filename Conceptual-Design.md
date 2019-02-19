@@ -27,7 +27,6 @@ Data|Information from sensor|Display of the game
 
 5.Display result and reward the player.
 
-### User Interaction-System Behavior table
 
 ### Functional tree
 
