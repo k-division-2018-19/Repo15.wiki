@@ -40,3 +40,7 @@ Data|Information from sensor|Display of the game
 
 ### Concepts
 
+Concept 1
+
+![img_20190219_152834](https://user-images.githubusercontent.com/47136483/53006599-82a48880-345b-11e9-865b-03149b7aa216.jpg)
+
