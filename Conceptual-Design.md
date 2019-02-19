@@ -28,7 +28,7 @@ Data|Information from sensor|Display of the game
 5.Display result and reward the player.
 
 
-### Functional tree
+### Function tree
 
 ![function chart](https://user-images.githubusercontent.com/47136483/53002668-3bb29500-3453-11e9-95ee-e3b3a3a58b9d.png)
 
