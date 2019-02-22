@@ -57,7 +57,6 @@ Safety
 
 User-interaction
 
-Affordable
 
 ### Problem Definition version 1.1
 
@@ -67,7 +66,6 @@ Objectives
 
 2.User-interaction
 
-3.Affordable
 
 
 "Design a game machine  which ensures safe operations, with user interaction and should be affordable."
@@ -75,11 +73,9 @@ Objectives
 ### Problem Definition version 1.2
 Identify constraints
 
-1dimensions of the game machine must not exceed 30 cm x 30 cm x 30 cm
+1.dimensions of the game machine must not exceed 30 cm x 30 cm x 30 cm
 
-1.AC voltage or rechargeable battery
-
-2.1 to 5 minutes of game-play
+2.3 minutes of game-play
 
 3.Must provide 3 chances/lives for the user
 
