@@ -47,10 +47,10 @@ concept 2
 
 ### Morphological chart
 
-Function|mean1|mean2|mean3
--|-|-
-1.Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors | Activation by code
-2.Timer activation|LED indicators|LCD Display|Alarms and Buzzers
-3.Player time alerting| LED Indicators|Alarms and buzzers|LCD display 
-4.Result Display|LCD Display|-|-
-5.Rewarding the player|code to the shop owner|Dispensing from the machine|-
+| |Function|mean1|mean2|mean3|
+|-|-|-|-|-|
+|1|Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors | Activation by code
+|2|Timer activation|LED indicators|LCD Display|Alarms and Buzzers
+|3|Player time alerting| LED Indicators|Alarms and buzzers|LCD display 
+|4|Result Display|LCD Display|-|-
+|5|Rewarding the player|code to the shop owner|Dispensing directly from the machine|-|-
