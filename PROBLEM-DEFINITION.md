@@ -12,7 +12,8 @@
 Question such as | Answer | This Question helps Designer in
 -|-|-
 1.What must the machine be able to do?|Entertain the user|Objective
-2.How must it interact with the user?|Screen|Objective
+2.Should it be portable?|Yes|Objective
+3.What are other objectives|It should be safe and easy to use|Objective
 3.What audience does it target?|all age groups above 8 years|Objective
 4.What should be the dimensions of the game machine?|30cm x 30 cm x 30cm|Constraint
 5.How can it be powered?|AC voltage or rechargeable battery|Constraint
