@@ -34,9 +34,8 @@ Data|Information from sensor|Display of the game
 
 ### Glass box representation
 
-![glass box](https://user-images.githubusercontent.com/47136483/53002509-d78fd100-3452-11e9-8da8-b365e1fc39ac.png)
+![glass box](https://user-images.githubusercontent.com/47136483/53217257-641dd780-367d-11e9-8d10-5eb8f0b21ca6.png)
 
-### Morphological chart
 
 ### Concepts
 
@@ -46,4 +45,12 @@ Concept 1
 
 concept 2
 
-![img_20190219_162111 pinball](https://user-images.githubusercontent.com/47136483/53010090-f007e780-3462-11e9-936a-a23de1847869.jpg)
+### Morphological chart
+
+Function|mean1|mean2|mean3
+-|-|-
+1.Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors | Activation by code
+2.Timer activation|LED indicators|LCD Display|Alarms and Buzzers
+3.Player time alerting| LED Indicators|Alarms and buzzers|LCD display 
+4.Result Display|LCD Display|-|-
+5.Rewarding the player|code to the shop owner|Dispensing from the machine|-
