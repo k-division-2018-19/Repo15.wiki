@@ -41,7 +41,7 @@ Data|Information from sensor|Display of the game
 
 Concept 1
 
-![img-20190222-wa0010](https://user-images.githubusercontent.com/47136483/53233817-43bd3f80-36b4-11e9-8a73-992d6e285217.jpg)
+![20190222_151747](https://user-images.githubusercontent.com/47136483/53234456-90554a80-36b5-11e9-832a-7983a7827442.jpg)
 
 concept 2
 
@@ -52,6 +52,9 @@ concept 3
 ![img-20190222-wa0008](https://user-images.githubusercontent.com/47136483/53233909-70715700-36b4-11e9-862f-9496a326f3ce.jpg)
 
 concept 4
+
+![img-20190222-wa0010](https://user-images.githubusercontent.com/47136483/53233817-43bd3f80-36b4-11e9-8a73-992d6e285217.jpg)
+
 
 
 
