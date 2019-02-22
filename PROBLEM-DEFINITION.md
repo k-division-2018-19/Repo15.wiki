@@ -20,7 +20,7 @@ Question such as | Answer | This Question helps Designer in
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000 to rs.3500|Constraint
 8.How many chances or lives must it provide to the user|3 lives|Constraint
-9.How much time must one game-play be?|1 to 5 minutes|Constraint
+9.How much time must one game-play be?|3 minutes|Constraint
 10.Should it accept inputs from the user?|Yes|Function
 11.What all functions can it perform?|It can control the game through sensor.|Function
 12.Must it record High-score?|Yes|Function
@@ -38,11 +38,7 @@ Considering the cost of all the components that are used in product, this was th
 
 ### 1.1 Prepare a list of design objectives
 
-The game machine should have a good battery backup.
-
 The game machine should be interactive with the user.
-
-The game machine should be affordable.
 
 The game machine should be safe to perform all the operations.
 
@@ -89,21 +85,19 @@ Identify constraints
 
 4.Weight of the machine must not exceed 4 kg
 
-"Design a AC or DC powered compact game machine roughly of size 30 cm X 30 cm X 30 cm which ensures safe operations. It must have a good user Interaction and provide 3 lives in a game-play lasting from 1 to 5 minutes. The machine must not weigh more than 4 kg.
+"Design a AC or DC powered compact game machine roughly of size 30 cm X 30 cm X 30 cm which ensures safe operations. It must have a good user Interaction and provide 3 lives in a game-play lasting from 3 minutes. The machine must not weigh more than 4 kg.
 
 
 
 ### Problem Definition version 1.3
 
 ### 1.4 Establish functions
-1.Accept inputs from the User
+1.Activate upon accepting tokens from the user to activate the game
 
 2.Control the game through sensors
 
 3.Keep a track of the High-score scored in the machine
 
-4.Activate upon accepting tokens from the user to activate the game
+4.Reward the gamer after he/she wins it.
 
-5.Reward the gamer after he/she wins it.
-
-"Design an affordable AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 30 cm X 30 cm X 30 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction and provide 3 lives in a game-play lasting from 1 to 5 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine and reward the winner."
+"Design an affordable AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 30 cm X 30 cm X 30 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction and provide 3 lives in a game-play lasting from 3 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine and reward the winner."
