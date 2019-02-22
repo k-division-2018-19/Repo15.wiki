@@ -41,9 +41,19 @@ Data|Information from sensor|Display of the game
 
 Concept 1
 
-![img_20190219_152834](https://user-images.githubusercontent.com/47136483/53006599-82a48880-345b-11e9-865b-03149b7aa216.jpg)
+![img-20190222-wa0010](https://user-images.githubusercontent.com/47136483/53233817-43bd3f80-36b4-11e9-8a73-992d6e285217.jpg)
 
 concept 2
+
+![img-20190222-wa0009](https://user-images.githubusercontent.com/47136483/53233882-5df71d80-36b4-11e9-8bcc-03610060026a.jpg)
+
+concept 3
+
+![img-20190222-wa0008](https://user-images.githubusercontent.com/47136483/53233909-70715700-36b4-11e9-862f-9496a326f3ce.jpg)
+
+concept 4
+
+
 
 ### Morphological chart
 
