@@ -42,13 +42,19 @@ The game machine should be interactive with the user.
 
 The game machine should be safe to perform all the operations.
 
+The game must be entertaining.
+
+The game must be portable.
+
 ### 1.2 Prioritize the identified design objectives
 Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
-Goals|Safety|User-Interactive|Affordable|Score
--|-|-|-
-Safety|***|1|1|
-User-interactive|0|***|1|
+Goals|Safety|User-Interactive|Entertainment|Portability|Score|
+-|-|-|-|-|-|
+Safety|***|1|1|1|3|
+User-interactive|0|***|1|1|2|
+Entertainment|0|0|***|0|0|
+Portability|0|1|0|***|1|
 
 
 ### Rank the objectives in order decreasing value of importance
@@ -65,8 +71,8 @@ Objectives
 1.Safety
 
 2.User-interaction
-
-
+ 
+3.Entertainment
 
 "Design a game machine  which ensures safe operations, with user interaction."
 
