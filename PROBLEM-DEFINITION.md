@@ -15,7 +15,7 @@ Question such as | Answer | This Question helps Designer in
 2.Should it be portable?|Yes|Objective
 3.What are other objectives|It should be safe and easy to use|Objective
 3.What audience does it target?|all age groups above 8 years|Objective
-4.What should be the dimensions of the game machine?|30cm x 30 cm x 30cm|Constraint
+4.What should be the dimensions of the game machine?|45 cm x 45 cm x 45 cm|Constraint
 5.How can it be powered?|AC voltage or rechargeable battery|Constraint
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000 to rs.3500|Constraint
@@ -46,10 +46,10 @@ The game machine should be safe to perform all the operations.
 Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
 Goals|Safety|User-Interactive|Affordable|Score
--|-|-|-|-
-Safety|***|1|1|2
-User-interactive|0|***|1|1
-Affordable|0|0|***|0
+-|-|-|-
+Safety|***|1|1|
+User-interactive|0|***|1|
+
 
 ### Rank the objectives in order decreasing value of importance
 
@@ -68,7 +68,7 @@ Objectives
 
 
 
-"Design a game machine  which ensures safe operations, with user interaction and should be affordable."
+"Design a game machine  which ensures safe operations, with user interaction."
 
 ### Problem Definition version 1.2
 Identify constraints
