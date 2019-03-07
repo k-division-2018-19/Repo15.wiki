@@ -1,6 +1,6 @@
 ## Problem Definition
 
-"Design an entertaining AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction and provide 3 lives in a game-play lasting from 3 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine".
+"Design an portable,entertaining AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting from 3 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine".
 
 ### List of Inputs and Outputs
 contents|inputs|outputs
@@ -57,7 +57,7 @@ concept 4
 
 ### Morphological chart
 
-| |Function|mean1|mean2|mean3|
+| |Function|Mean1|Mean2|Mean3|
 |-|-|-|-|-|
 |1|Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors |-
 |2|Timer and game activation|Buttons|Touch sensors|Alarms and Buzzers
