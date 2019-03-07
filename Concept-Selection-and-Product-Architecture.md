@@ -10,14 +10,14 @@
 ## 2.Pugh Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|design Idea 4|
 |-|-|-|-|-|-|
-|Entertainment|9|+|DATUM|+|+|--|
-|Portability|5|-|DATUM|-|++|
-|Safety|8|++|DATUM|--|+|--|
-|Easy to use|7|++|DATUM|-|++|
-|Targeted age group|6|+|DATUM|--|+|
-|Positive score|***|45|0|9|47|
-|Negative score|***|-5|0|-34|0|
-|total score|***|40|0|-25|47|
+|Entertainment|9|DATUM|+|+|+|
+|Portability|5|DATUM|-|--|-|
+|Safety|8|DATUM|0|0|0|0|
+|Easy to use|7|DATUM|0|0|-|
+|Targeted age group|6|DATUM|+|+|--|
+|Positive score|***|0|15|15|9|
+|Negative score|***|0|5|10|24|
+|total score|***|0|10|5|-16|
 
 ## 3.Justification to the Pugh chart
 
@@ -25,48 +25,46 @@ Design 1
 
 |Objective|Score|justification|
 |-|-|-|
-|Entertainment|+|It will be more fun to aim and throw ball with the exact force|
-|Portability|++|It can connected to the wall with some screws only|
-|safety|+|It will be far from the player and there would be no harm |
-|easy to use|++|It just requires the user to shoot the ball into the hoop |
-|Targeted age group|+|It can be played by young kids also|
+|Entertainment|Datum|-|
+|Portability|Datum|-|
+|safety|Datum|-|
+|easy to use|Datum|-|
+|Targeted age group|Datum|-|
 
 Design 2
 
 |Objective|Score|justification|
 |-|-|-|
-|Entertainment|+|DATUM|
-|Portability|++|DATUM|
-|safety|+|DATUM|
-|easy to use|++|DATUM|
-|Targeted age group|+|DATUM|
+|Entertainment|++|it would be more challenging to hit moving targets|
+|Portability|-|Requires whole setup table to be lifted|
+|safety|0|It is as safe as the datum|
+|easy to use|0|the usage is similar to the datum|
+|Targeted age group|++|Kids would be able to enjoy more|
 
 
 Design 3
 
 |Objective|Score|justification|
 |-|-|-|
-|Entertainment|+|it would be more entertaining by catching and throwing|
-|Portability|++|It can be fit by screws only|
-|safety|+|It would be safe than slingshot as hand could get stuck in the slingshot|
-|easy to use|++|Ball must be thrown in the hoop and caught back from the launcher|
-|Targeted age group|+|It will be safe for children as there is no threat of the slingshot|
+|Entertainment|+|it can be more fun as targets are to be shot only when they come up|
+|Portability|--|Whole setup would weigh more than the datum|
+|safety|0|It is as safe as the datum|
+|easy to use|0|Its usage is similar to datum|
+|Targeted age group|-|It would be hard for children|
 
 Design 4
 
 |Objective|Score|justification|
 |-|-|-|
-|Entertainment|+|Throwing the ball by aiming would be more entertaining|
-|Portability|++|It can be easily detached|
-|safety|+|The ball and the hoop would be far away from the user|
-|easy to use|++|The ball must be thrown in the hoop|
-|Targeted age group|+|Even small kids can play|
+|Entertainment|+|It would be very hard and challenging|
+|Portability|-|The setup would be slightly heavy|
+|safety|0|It is as safe as the datum|
+|easy to use|--|Gaming would be hard as Target rotates as well as revolves|
+|Targeted age group|--|It would become very hard for children|
 
 ## 4.Selected design
 
-Design 4
-
-![img-20190222-wa0010](https://user-images.githubusercontent.com/47136483/53233817-43bd3f80-36b4-11e9-8a73-992d6e285217.jpg)
+Design 2
 
 
 ## 5.Identified list of subsystems
