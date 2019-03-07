@@ -41,19 +41,16 @@ Data|Information from sensor|Display of the game
 
 Concept 1
 
-![20190222_151747](https://user-images.githubusercontent.com/47136483/53234456-90554a80-36b5-11e9-832a-7983a7827442.jpg)
+
 
 concept 2
 
-![img-20190222-wa0009](https://user-images.githubusercontent.com/47136483/53233882-5df71d80-36b4-11e9-8bcc-03610060026a.jpg)
+
 
 concept 3
 
-![img-20190222-wa0008](https://user-images.githubusercontent.com/47136483/53233909-70715700-36b4-11e9-862f-9496a326f3ce.jpg)
 
 concept 4
-
-![img-20190222-wa0010](https://user-images.githubusercontent.com/47136483/53233817-43bd3f80-36b4-11e9-8a73-992d6e285217.jpg)
 
 
 
@@ -62,8 +59,8 @@ concept 4
 
 | |Function|mean1|mean2|mean3|
 |-|-|-|-|-|
-|1|Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors | Activation by code
-|2|Timer activation|LED indicators|LCD Display|Alarms and Buzzers
-|3|Player time alerting| LED Indicators|Alarms and buzzers|LCD display 
-|4|Result Display|LCD Display|-|-
+|1|Token Accepting and authentication|use of IR sensor| Use of Ultrasonic sensors |-
+|2|Timer and game activation|Buttons|Touch sensors|Alarms and Buzzers
+|3|Player time alerting| LED Indicators|Alarms and buzzers|LED display 
+|4|Result Display|LCD Display|Seven segment display|LED Display
 |5|Rewarding the player|code to the shop owner|Dispensing directly from the machine|-|-
