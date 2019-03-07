@@ -2,10 +2,12 @@
 ### Phase 1:Problem Definition
 ### Case study
 1. Need Statement:"Game Machine"
-2. Designers: Prashant Kumar
-              Nishant A Bhoomraddi
-              Prajwal M Patang 
-              Pruthvi Chalase
+2. Designers:
+              Prajwal M Patang,
+              Nishant A Bhoomraddi,
+              Prashant Kumar,
+              Pruthvi Chalase,
+
 3. Clients: Doddesh Marebal
 4. Users: All age groups above 8 years
 
@@ -19,13 +21,12 @@ Question such as | Answer | This Question helps Designer in
 5.How can it be powered?|AC voltage or rechargeable battery|Constraint
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000 to rs.3500|Constraint
-8.How many chances or lives must it provide to the user|3 lives|Constraint
-9.How much time must one game-play be?|3 minutes|Constraint
-10.Should it accept inputs from the user?|Yes|Function
-11.What all functions can it perform?|It can control the game through sensor.|Function
-12.Must it record High-score?|Yes|Function
-13.Should it accept tokens from the user to activate the machine?|Yes|Function
-14.What must it do after winning?|Reward the gamer|Function
+8.How much time must one game-play be?|3 minutes|Constraint
+9.Should it accept inputs from the user?|Yes|Function
+10.What all functions can it perform?|It can control the game through sensor.|Function
+11.Must it record High-score?|Yes|Function
+12.Should it accept tokens from the user to activate the machine?|Yes|Function
+13.What must it do after winning?|Reward the gamer|Function
 
 
 ### Following was the information obtained through basic research and customer interaction.
@@ -63,6 +64,10 @@ Safety
 
 User-interaction
 
+Portable
+
+Entertaining
+
 
 ### Problem Definition version 1.1
 
@@ -71,23 +76,23 @@ Objectives
 1.Safety
 
 2.User-interaction
- 
-3.Entertainment
 
-"Design a game machine  which ensures safe operations, with user interaction."
+3.Portability
+ 
+4.Entertainment
+
+"Design a portable and entertaining game machine which ensures safe operations, with user interaction."
 
 ### Problem Definition version 1.2
 Identify constraints
 
-1.dimensions of the game machine must not exceed 30 cm x 30 cm x 30 cm
+1.dimensions of the game machine must not exceed 45 cm x 45 cm x 45 cm
 
 2.3 minutes of game-play
 
-3.Must provide 3 chances/lives for the user
+3.Weight of the machine must not exceed 4 kg
 
-4.Weight of the machine must not exceed 4 kg
-
-"Design a AC or DC powered compact game machine roughly of size 30 cm X 30 cm X 30 cm which ensures safe operations. It must have a good user Interaction and provide 3 lives in a game-play lasting from 3 minutes. The machine must not weigh more than 4 kg.
+"Design a AC or DC powered compact,portable and entertaining game machine roughly of size 45 cm X 45 cm X 45 cm which ensures safe operations. It must have a good user Interaction in a game-play lasting from 3 minutes. The machine must not weigh more than 4 kg.
 
 
 
@@ -102,4 +107,4 @@ Identify constraints
 
 4.Reward the gamer after he/she wins it.
 
-"Design an affordable AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction and provide 3 lives in a game-play lasting from 3 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine and reward the winner."
+"Design an AC or DC powered,compact, portable and entertaining game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting from 3 minutes. The game must be able to be controlled from sensors. It must keep track of High-score on that machine and reward the winner."
