@@ -65,7 +65,7 @@ Design 4
 ## 4.Selected design
 
 Design 2
-
+![img_20190308_083123](https://user-images.githubusercontent.com/47136483/54005165-6c4a3c80-417e-11e9-89eb-de31253a483d.jpg)
 
 ## 5.Identified list of subsystems
 
