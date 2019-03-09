@@ -75,6 +75,12 @@ Design 2
 
 3.Result and reward system
 
+CLUSTERING
+
+![cluster](https://user-images.githubusercontent.com/47136483/54066917-675cba00-425e-11e9-81cf-fa2c1810e575.png)
+
+
+
 
 ## 6.System interaction details table
 
