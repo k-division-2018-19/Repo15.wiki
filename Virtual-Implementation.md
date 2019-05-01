@@ -25,3 +25,6 @@
 
 ### Circuit Diagram
 ![Screenshot (5)_LI](https://user-images.githubusercontent.com/47136483/57007589-a0e6dd00-6b9e-11e9-9ca7-91bd721ff3c4.jpg)
+
+### Bill Of Materials
+![Screenshot (4)](https://user-images.githubusercontent.com/47136483/57007905-f02e0d00-6ba0-11e9-9a9d-1e9705cc0b12.png)
