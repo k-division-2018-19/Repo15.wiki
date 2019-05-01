@@ -15,3 +15,13 @@
 
 ### Bill of Materials
 ![Screenshot (22)](https://user-images.githubusercontent.com/47136483/56748855-34cf3800-679e-11e9-92c4-ee39350b3f8f.png)
+
+
+
+## Sprint2
+
+### 3-D Model
+![Screenshot (2)](https://user-images.githubusercontent.com/47136483/57007628-f28f6780-6b9e-11e9-828f-a89475c725f9.png)
+
+### Circuit Diagram
+![Screenshot (5)_LI](https://user-images.githubusercontent.com/47136483/57007589-a0e6dd00-6b9e-11e9-9ca7-91bd721ff3c4.jpg)
