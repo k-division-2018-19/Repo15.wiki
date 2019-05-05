@@ -1,6 +1,6 @@
 ## Problem Definition
 
-"Design an portable,entertaining AC or DC powered game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting from 3 minutes. The game must be able to be controlled through sensors. It must keep track of High-score on that machine".
+"Design an AC or DC powered,compact, portable and entertaining game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting 3 chances. The game must be able to be controlled from sensors. It must display the score once the game is played."
 
 ### List of Inputs and Outputs
 contents|inputs|outputs
@@ -21,11 +21,9 @@ Data|Information from sensor|Display of the game
 
 2.Start the game
 
-3.Run the game and timer.
+3.Run the game.
 
-4.Notify the end of time.
-
-5.Display result and reward the player.
+4.Display result .
 
 
 ### Function tree
