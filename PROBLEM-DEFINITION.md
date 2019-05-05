@@ -21,12 +21,11 @@ Question such as | Answer | This Question helps Designer in
 5.How can it be powered?|AC voltage or rechargeable battery|Constraint
 6.What should be the maximum weight of the prototype?|4 kg(approximate)|Constraint
 7.What is the budget of the project?|Rs. 3000 to rs.3500|Constraint
-8.How much time must one game-play be?|3 minutes|Constraint
+8.How many chances one game-play has?|3 chances|Constraint
 9.Should it accept inputs from the user?|Yes|Function
 10.What all functions can it perform?|It can control the game through sensor.|Function
-11.Must it record High-score?|Yes|Function
-12.Should it accept tokens from the user to activate the machine?|Yes|Function
-13.What must it do after winning?|Reward the gamer|Function
+11.Should it accept tokens from the user to activate the machine?|Yes|Function
+12.What must it do after winning?|Display the score|Function
 
 
 ### Following was the information obtained through basic research and customer interaction.
@@ -88,11 +87,11 @@ Identify constraints
 
 1.dimensions of the game machine must not exceed 45 cm x 45 cm x 45 cm
 
-2.3 minutes of game-play
+2.3 chances during game-play
 
 3.Weight of the machine must not exceed 4 kg
 
-"Design a AC or DC powered compact,portable and entertaining game machine roughly of size 45 cm X 45 cm X 45 cm which ensures safe operations. It must have a good user Interaction in a game-play lasting from 3 minutes. The machine must not weigh more than 4 kg.
+"Design a AC or DC powered compact,portable and entertaining game machine roughly of size 45 cm X 45 cm X 45 cm which ensures safe operations. It must have a good user Interaction in a game-play lasting 3 chances. The machine must not weigh more than 4 kg.
 
 
 
@@ -107,4 +106,4 @@ Identify constraints
 
 4.Reward the gamer after he/she wins it.
 
-"Design an AC or DC powered,compact, portable and entertaining game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting from 3 minutes. The game must be able to be controlled from sensors. It must keep track of High-score on that machine and reward the winner."
+"Design an AC or DC powered,compact, portable and entertaining game machine that reads inputs from the user.It must be compact roughly the size of 45 cm X 45 cm X 45 cm and weigh not more than 4 kg.It must be activated only when the user inputs tokens. It must be safe to use and must have a good user Interaction in a game-play lasting 3 chances. The game must be able to be controlled from sensors. It must display the score once the game is played."
