@@ -1,0 +1,3 @@
+We tested this subsystem using balls to throw at the targets. the dc motors were running. At first we encountered a problem with the delay given to the motors. Since they motors were of different speeds, we had thought that we can control their direction using delay of different quantity. but the delay function delays the whole Arduino. So we had to give every motor the same delay.
+
+In the end all the motors were running perfectly
