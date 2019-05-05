@@ -40,4 +40,5 @@
 ![Screenshot (30)](https://user-images.githubusercontent.com/47136483/57197098-bd10c280-6f80-11e9-84f9-b3007dc22a36.png)
 
 ### Bill of materials
-![Screenshot (27)](https://user-images.githubusercontent.com/47136483/57196927-006a3180-6f7f-11e9-89fc-e4614f2100de.png)
+![Screenshot (32)](https://user-images.githubusercontent.com/47136483/57197145-3a3c3780-6f81-11e9-8950-433413d24e6b.png)
+
