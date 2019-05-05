@@ -35,6 +35,8 @@
 
 ## Sprint 3
 ### Circuit diagram
+![Screenshot (40)](https://user-images.githubusercontent.com/47136483/57198523-84c5b000-6f91-11e9-9c07-1bd86679ce55.png)
+
 
 ### Flowchart
 ![Screenshot (30)](https://user-images.githubusercontent.com/47136483/57197098-bd10c280-6f80-11e9-84f9-b3007dc22a36.png)
