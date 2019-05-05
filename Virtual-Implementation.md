@@ -14,7 +14,7 @@
 
 
 ### Bill of Materials
-![Screenshot (22)](https://user-images.githubusercontent.com/47136483/56748855-34cf3800-679e-11e9-92c4-ee39350b3f8f.png)
+![Screenshot (28)](https://user-images.githubusercontent.com/47136483/57196907-d3b61a00-6f7e-11e9-8e49-b4bb7d577b23.png)
 
 
 
@@ -32,3 +32,11 @@
 
 ### Bill Of Materials
 ![Screenshot (4)](https://user-images.githubusercontent.com/47136483/57007905-f02e0d00-6ba0-11e9-9a9d-1e9705cc0b12.png)
+
+## Sprint 3
+### Circuit diagram
+
+### Flowchart
+
+### Bill of materials
+![Screenshot (27)](https://user-images.githubusercontent.com/47136483/57196927-006a3180-6f7f-11e9-89fc-e4614f2100de.png)
