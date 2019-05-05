@@ -1,0 +1,1 @@
+We tested the display for the right contrast and the display was working perfectly
